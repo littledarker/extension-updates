@@ -10,12 +10,12 @@
     ]
   },
   "testing": {
-    "version": "0.49.0.124",
+    "version": "0.49.1.125",
     "url": "https://raw.githubusercontent.com/littledarker/extension-updates/main/extension-testing.enc",
-    "sha256": "4e6b1602ecaa6bcbb22e1755dcd7613c131eca2220d22587f2f20fca0275710d",
-    "signature": "ZmYKOZSYi7UMXs5DwqxW/u9ou2nJ7kTnd4IrsyeA9iRoXZPlYUWmAmJnJnGPofCigyN0wic2n++aJRGRXzCxDw==",
+    "sha256": "9812e4c64b606bc524916a41f82b86bd5daeb938b26642a46cf2ecfc1b3c6ab0",
+    "signature": "oHDTlbUSyuTodVkXMJX6lvuG07p0YWa4E8YuLnc3KHKljF0dYbd48Nr1QNVk7gIWh+JjV0sIrQRHnxYfiA5aGQ==",
     "changelog": [
-      "Add erid detection to word-filter auto-category.",
+      "Fix word-filter settings reset on Google sync",
       "Co-authored-by: Cursor <cursoragent@cursor.com>"
     ]
   },
