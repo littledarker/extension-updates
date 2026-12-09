@@ -10,12 +10,12 @@
     ]
   },
   "testing": {
-    "version": "0.49.1.125",
+    "version": "0.50.0.126",
     "url": "https://raw.githubusercontent.com/littledarker/extension-updates/main/extension-testing.enc",
-    "sha256": "9812e4c64b606bc524916a41f82b86bd5daeb938b26642a46cf2ecfc1b3c6ab0",
-    "signature": "oHDTlbUSyuTodVkXMJX6lvuG07p0YWa4E8YuLnc3KHKljF0dYbd48Nr1QNVk7gIWh+JjV0sIrQRHnxYfiA5aGQ==",
+    "sha256": "4c56e65380a157d2b06e5cd482c2fd668d437e579b8fd71e62e847ceba7b04da",
+    "signature": "jQNweG+0VUnJeR22DBu9JtH589xNpaNGgOpJOqXBczHiFz3Cai+AkQFqesp5uRO/BMkcOyeLLKqW+EXM6R3osQ==",
     "changelog": [
-      "Fix word-filter settings reset on Google sync",
+      "Add user-highlighter module",
       "Co-authored-by: Cursor <cursoragent@cursor.com>"
     ]
   },
