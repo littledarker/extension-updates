@@ -10,12 +10,12 @@
     ]
   },
   "testing": {
-    "version": "0.51.0.128",
+    "version": "0.51.1.129",
     "url": "https://raw.githubusercontent.com/littledarker/extension-updates/main/extension-testing.enc",
-    "sha256": "368513604017c1f3551d8df5c2407e71339f60479ae29f8b869c461a52d8e59f",
-    "signature": "VlXf2ALIbQL0D0C+aYZJ3DwCwzPEOyJZoLrhRHj1fSkSeFzg8MGLBaopRnb4mHpI8ckCeztIHX44xtiG5NZTBg==",
+    "sha256": "11ba559c23c35e6a620b02c5d618a760445c6fc1a650f25a91dbeb07e67ab953",
+    "signature": "beKBhxODcucBwqbMQmZS+qaammrN3kf2OzcjYTyBGFbZ/YpFlNnFrREfS1EKDGGyxF58hUwftLEXJ+A06iw57g==",
     "changelog": [
-      "Add Google Drive cloud backup of settings",
+      "Show Drive access button when scope is missing",
       "Co-authored-by: Grok Build <cursoragent@cursor.com>"
     ]
   },
