@@ -10,12 +10,12 @@
     ]
   },
   "testing": {
-    "version": "0.50.1.127",
+    "version": "0.51.0.128",
     "url": "https://raw.githubusercontent.com/littledarker/extension-updates/main/extension-testing.enc",
-    "sha256": "6e68160aa88a13436fd4ae38efbd42860d7617c475168892191ee629ccc6c742",
-    "signature": "EqgPTRh4uwRpt5UTWDhmDfrL9ZndOZgN3dOBbh09YPUAtRbbaWnwHiO/Qxqgov471rXwpomnfVrM1XzAQxtm4w==",
+    "sha256": "368513604017c1f3551d8df5c2407e71339f60479ae29f8b869c461a52d8e59f",
+    "signature": "VlXf2ALIbQL0D0C+aYZJ3DwCwzPEOyJZoLrhRHj1fSkSeFzg8MGLBaopRnb4mHpI8ckCeztIHX44xtiG5NZTBg==",
     "changelog": [
-      "Fix timezone toggle click in entity counter",
+      "Add Google Drive cloud backup of settings",
       "Co-authored-by: Grok Build <cursoragent@cursor.com>"
     ]
   },
