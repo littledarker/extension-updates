@@ -10,12 +10,12 @@
     ]
   },
   "testing": {
-    "version": "0.51.1.129",
+    "version": "0.52.1.130",
     "url": "https://raw.githubusercontent.com/littledarker/extension-updates/main/extension-testing.enc",
-    "sha256": "11ba559c23c35e6a620b02c5d618a760445c6fc1a650f25a91dbeb07e67ab953",
-    "signature": "beKBhxODcucBwqbMQmZS+qaammrN3kf2OzcjYTyBGFbZ/YpFlNnFrREfS1EKDGGyxF58hUwftLEXJ+A06iw57g==",
+    "sha256": "7326aca44c53593a2d69e2d812a37a3afb851d57da8fea7a6d112c9d64f55521",
+    "signature": "isOLbziBScNgS37LHe8SgpoDTFDXVLSBN8/9yiBevngM1jc+h8SH8jqHTPXs7cDg2mcPEOifW6QMrShiWAS9lw==",
     "changelog": [
-      "Show Drive access button when scope is missing",
+      "Auto-create main spreadsheet and Tasks list when missing",
       "Co-authored-by: Grok Build <cursoragent@cursor.com>"
     ]
   },
