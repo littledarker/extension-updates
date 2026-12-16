@@ -10,13 +10,13 @@
     ]
   },
   "testing": {
-    "version": "0.50.0.126",
+    "version": "0.50.1.127",
     "url": "https://raw.githubusercontent.com/littledarker/extension-updates/main/extension-testing.enc",
-    "sha256": "4c56e65380a157d2b06e5cd482c2fd668d437e579b8fd71e62e847ceba7b04da",
-    "signature": "jQNweG+0VUnJeR22DBu9JtH589xNpaNGgOpJOqXBczHiFz3Cai+AkQFqesp5uRO/BMkcOyeLLKqW+EXM6R3osQ==",
+    "sha256": "6e68160aa88a13436fd4ae38efbd42860d7617c475168892191ee629ccc6c742",
+    "signature": "EqgPTRh4uwRpt5UTWDhmDfrL9ZndOZgN3dOBbh09YPUAtRbbaWnwHiO/Qxqgov471rXwpomnfVrM1XzAQxtm4w==",
     "changelog": [
-      "Add user-highlighter module",
-      "Co-authored-by: Cursor <cursoragent@cursor.com>"
+      "Fix timezone toggle click in entity counter",
+      "Co-authored-by: Grok Build <cursoragent@cursor.com>"
     ]
   },
   "sid": {
