@@ -10,12 +10,12 @@
     ]
   },
   "testing": {
-    "version": "0.57.0.136",
+    "version": "0.57.1.137",
     "url": "https://raw.githubusercontent.com/littledarker/extension-updates/main/extension-testing.enc",
-    "sha256": "4df575d61c2c387f32cfeb57aec252cebf72d6f0849e5beeec782d76be4e8c32",
-    "signature": "52ckmsaYGpcUNu74I+e2p8iXEl8ksrBIxq6L/TSpkBZaWGs1S31YBR0ejOFyUbd9nKRbelEbunbksp35ewtZ1A==",
+    "sha256": "05083fc4992a3a0e7e02b49cd8ea42ab6bcaf62d9ac55d183cdf598488aae0af",
+    "signature": "H7NPTAzTpyV46Mj9Crogx5lgqjc33h3ZgZAz5CosORUe3ijP3tHkp4M/0oS4Vqikn1QukvFb+Msw65kbBreljw==",
     "changelog": [
-      "Chart: 15m/1h steps only, filled area mode, time axis labels",
+      "Redraw chart time labels when display time zone changes",
       "Co-authored-by: Grok Build <cursoragent@cursor.com>"
     ]
   },
