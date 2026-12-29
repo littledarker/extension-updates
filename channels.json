@@ -10,12 +10,12 @@
     ]
   },
   "testing": {
-    "version": "0.56.0.134",
+    "version": "0.56.1.135",
     "url": "https://raw.githubusercontent.com/littledarker/extension-updates/main/extension-testing.enc",
-    "sha256": "bc53aa58659a15ab4f880d777d945e490dd8a5d698f5a32c02347d850cc18e0e",
-    "signature": "mCKwZ93/d70unTo5w6CwOoskxtIVutYEj4VsyHDF39Hz5mmYjjvh7zmFONOyyJkZfVLU85Swgewhr4Zk07UmaA==",
+    "sha256": "be348ac483297a616eab22495a878180218c4935e74353cf235e91f686e148d2",
+    "signature": "EkoBMhhxYsPk/qCGq98xRRJKQNFEtEUuOeOSyZmZzCIx6h4LErD8pKAL1qQTwSJw/Jhoc9ptiJtUtz6jAmp8tw==",
     "changelog": [
-      "Log raw per-check values to dns_hourly and chart them",
+      "Fix dns_hourly write on tabs with fewer columns",
       "Co-authored-by: Grok Build <cursoragent@cursor.com>"
     ]
   },
