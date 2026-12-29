@@ -10,12 +10,12 @@
     ]
   },
   "testing": {
-    "version": "0.53.0.131",
+    "version": "0.54.0.132",
     "url": "https://raw.githubusercontent.com/littledarker/extension-updates/main/extension-testing.enc",
-    "sha256": "3a0c93a50461809030761da2f7edf8df005775dfa2fde99e3db0d7d6762cc3f9",
-    "signature": "afZOEW/EOw+5W1tEsqQc56n1DzfwpDnVIWWD6gkCmroryDI9VNTI1s7+J3KcyBd5NvltRcoKEvHCSfep6BttCw==",
+    "sha256": "36ec209b39020d542e2f8fbfb8f7c5d75a2740016c5eeae3fdcee72d5ddbe54b",
+    "signature": "fBhwdROqYwqjy/KeO2cuXZWUADYKBNwR1L9eYYPptZ/ymvfFy3En2sHX/35k7TPkp0EUXgV7vRc99hV6MOZSpw==",
     "changelog": [
-      "Add shift chart to counter widget with dns_hourly snapshots",
+      "Make shift chart optional; use widget labels as series toggles",
       "Co-authored-by: Grok Build <cursoragent@cursor.com>"
     ]
   },
