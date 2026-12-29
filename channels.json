@@ -10,12 +10,12 @@
     ]
   },
   "testing": {
-    "version": "0.54.0.132",
+    "version": "0.55.1.133",
     "url": "https://raw.githubusercontent.com/littledarker/extension-updates/main/extension-testing.enc",
-    "sha256": "36ec209b39020d542e2f8fbfb8f7c5d75a2740016c5eeae3fdcee72d5ddbe54b",
-    "signature": "fBhwdROqYwqjy/KeO2cuXZWUADYKBNwR1L9eYYPptZ/ymvfFy3En2sHX/35k7TPkp0EUXgV7vRc99hV6MOZSpw==",
+    "sha256": "27994c3b323cbfc0f7ab759ddc7391d03777894531eacea97ed3aa6fb40d5095",
+    "signature": "lgq4h5UfgVtv2LRzxT2+L+gvN2LGWrJ60gozoKpX5bb2zYrBuwGEQ/OIFWSTpZ5iAZnk5KDnAPaKBWhP4KHdNA==",
     "changelog": [
-      "Make shift chart optional; use widget labels as series toggles",
+      "Shift chart: toggle by labels, always collect data, drop option",
       "Co-authored-by: Grok Build <cursoragent@cursor.com>"
     ]
   },
