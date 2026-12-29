@@ -10,12 +10,12 @@
     ]
   },
   "testing": {
-    "version": "0.55.1.133",
+    "version": "0.56.0.134",
     "url": "https://raw.githubusercontent.com/littledarker/extension-updates/main/extension-testing.enc",
-    "sha256": "27994c3b323cbfc0f7ab759ddc7391d03777894531eacea97ed3aa6fb40d5095",
-    "signature": "lgq4h5UfgVtv2LRzxT2+L+gvN2LGWrJ60gozoKpX5bb2zYrBuwGEQ/OIFWSTpZ5iAZnk5KDnAPaKBWhP4KHdNA==",
+    "sha256": "bc53aa58659a15ab4f880d777d945e490dd8a5d698f5a32c02347d850cc18e0e",
+    "signature": "mCKwZ93/d70unTo5w6CwOoskxtIVutYEj4VsyHDF39Hz5mmYjjvh7zmFONOyyJkZfVLU85Swgewhr4Zk07UmaA==",
     "changelog": [
-      "Shift chart: toggle by labels, always collect data, drop option",
+      "Log raw per-check values to dns_hourly and chart them",
       "Co-authored-by: Grok Build <cursoragent@cursor.com>"
     ]
   },
