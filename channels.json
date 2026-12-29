@@ -10,12 +10,12 @@
     ]
   },
   "testing": {
-    "version": "0.56.1.135",
+    "version": "0.57.0.136",
     "url": "https://raw.githubusercontent.com/littledarker/extension-updates/main/extension-testing.enc",
-    "sha256": "be348ac483297a616eab22495a878180218c4935e74353cf235e91f686e148d2",
-    "signature": "EkoBMhhxYsPk/qCGq98xRRJKQNFEtEUuOeOSyZmZzCIx6h4LErD8pKAL1qQTwSJw/Jhoc9ptiJtUtz6jAmp8tw==",
+    "sha256": "4df575d61c2c387f32cfeb57aec252cebf72d6f0849e5beeec782d76be4e8c32",
+    "signature": "52ckmsaYGpcUNu74I+e2p8iXEl8ksrBIxq6L/TSpkBZaWGs1S31YBR0ejOFyUbd9nKRbelEbunbksp35ewtZ1A==",
     "changelog": [
-      "Fix dns_hourly write on tabs with fewer columns",
+      "Chart: 15m/1h steps only, filled area mode, time axis labels",
       "Co-authored-by: Grok Build <cursoragent@cursor.com>"
     ]
   },
